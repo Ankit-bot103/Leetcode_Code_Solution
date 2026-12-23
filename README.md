@@ -29,11 +29,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Enumeration
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ankit-bot103/Leetcode_Code_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
